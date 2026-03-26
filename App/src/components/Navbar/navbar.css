@@ -1,0 +1,37 @@
+.dropdown-hover {
+  position: relative;
+  cursor: pointer;
+}
+
+.dropdown-label {
+  user-select: none;
+}
+
+.dropdown-menu-custom {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: white;
+  min-width: 180px;
+  border-radius: 6px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  display: none;
+  flex-direction: column;
+  z-index: 1000;
+}
+
+.dropdown-menu-custom a {
+  padding: 10px 14px;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+.dropdown-menu-custom a:hover {
+  background-color: #f1f5f9;
+}
+
+.dropdown-hover:hover .dropdown-menu-custom {
+  display: flex;
+}
+
